@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmeline Pankhurst — Fragmenty z „My Own Story"</title>
+    <style>
+        :root {
+            --navy: #1B2A4A;
+            --dark-navy: #0F172A;
+            --teal: #0D7377;
+            --gold: #C5922E;
+            --coral: #E17055;
+            --light-gray: #F0F0F0;
+            --med-gray: #999999;
+            --dark-text: #2D3436;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+            background: var(--dark-navy);
+            color: #E8E8E8;
+            line-height: 1.7;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%);
+            padding: 60px 20px 40px;
+            text-align: center;
+            border-bottom: 4px solid var(--coral);
+        }
+
+        .hero img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            object-position: top;
+            border-radius: 50%;
+            border: 4px solid var(--coral);
+            margin-bottom: 24px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+        }
+
+        .hero h1 {
+            font-size: 2.2em;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.1em;
+            color: var(--coral);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .hero .source {
+            font-size: 0.85em;
+            color: var(--med-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .intro {
+            background: rgba(225, 112, 85, 0.12);
+            border-left: 4px solid var(--coral);
+            padding: 20px 24px;
+            margin-bottom: 40px;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95em;
+            color: #ccc;
+        }
+
+        .fragment {
+            margin-bottom: 48px;
+        }
+
+        .fragment-header {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .fragment-number {
+            background: var(--coral);
+            color: #fff;
+            min-width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9em;
+            flex-shrink: 0;
+        }
+
+        .fragment h2 {
+            font-size: 1.3em;
+            color: var(--gold);
+        }
+
+        .fragment .context {
+            font-size: 0.88em;
+            color: var(--med-gray);
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .fragment .chapter-ref {
+            font-size: 0.8em;
+            color: var(--med-gray);
+            margin-bottom: 4px;
+        }
+
+        blockquote {
+            background: rgba(255,255,255,0.04);
+            border-left: 3px solid var(--coral);
+            padding: 16px 20px;
+            margin: 12px 0;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+            color: #ddd;
+        }
+
+
+        .footer {
+            text-align: center;
+            padding: 32px 20px;
+            color: var(--med-gray);
+            font-size: 0.8em;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer a {
+            color: var(--coral);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.6em; }
+            .hero img { width: 150px; height: 150px; }
+            blockquote { padding: 12px 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Emmeline_Pankhurst2.jpg/500px-Emmeline_Pankhurst2.jpg"
+         alt="Emmeline Pankhurst, ok. 1913">
+    <h1>Emmeline Pankhurst</h1>
+    <div class="subtitle">My Own Story (1914)</div>
+    <div class="source">Pankhurst, E. (1914). <em>My Own Story</em>. London: Eveleigh Nash.<br>
+    Domena publiczna: Project Gutenberg (eBook #34856). Tłumaczenie na język polski.</div>
+</div>
+
+<div class="container">
+
+    <div class="intro">
+        Wybrane fragmenty autobiografii Emmeline Pankhurst w tłumaczeniu na język polski —
+        materiał do analizy stylów przywódczych na zajęciach <strong>Psychologia Przywództwa</strong>
+        (Uniwersytet SWPS). Kontekst każdego fragmentu podany jest kursywą.
+    </div>
+
+    <!-- Fragment 1 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">1</div>
+            <h2>Geneza buntu — świadomość niesprawiedliwości</h2>
+        </div>
+        <div class="context">Pankhurst opisuje moment przebudzenia — zrozumienie, że system prawny dyskryminuje kobiety.</div>
+        <div class="chapter-ref">Księga I, Rozdział II</div>
+        <blockquote>
+            Sądziłam, że byłam sufrażystką, zanim zostałam Opiekunką Ubogich, ale teraz zaczęłam myśleć o głosie w rękach kobiet nie tylko jako o prawie, lecz jako o desperackiej konieczności. Jestem pewna, że to właśnie te biedne, pozbawione ochrony matki i ich dzieci były inspiracją ruchu walczącego.
+        </blockquote>
+    </div>
+
+    <!-- Fragment 2 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">2</div>
+            <h2>Założenie WSPU — „Czyny, nie słowa"</h2>
+        </div>
+        <div class="context">Październik 1903 — Pankhurst zakłada Społeczno-Polityczną Unię Kobiet w swoim domu w Manchesterze.</div>
+        <div class="chapter-ref">Księga I, Rozdział III</div>
+        <blockquote>
+            To było w październiku 1903 roku, gdy zaprosiłam kilka kobiet do mojego domu przy Nelson Street w Manchesterze w celu zorganizowania się. Przegłosowałyśmy nazwę naszego nowego stowarzyszenia — Społeczno-Polityczna Unia Kobiet [Women's Social and Political Union] — częściowo by podkreślić jego demokratyczny charakter, a częściowo by określić jego cel jako polityczny, a nie propagandowy. Postanowiłyśmy ograniczyć nasze członkostwo wyłącznie do kobiet, zachować całkowitą niezależność od wszelkich partii politycznych i nie zadowalać się niczym innym niż działaniem w naszej sprawie. „Czyny, nie słowa" — to miało być nasze stałe motto.
+        </blockquote>
+    </div>
+
+    <!-- Fragment 3 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">3</div>
+            <h2>Autokratyczna struktura organizacji</h2>
+        </div>
+        <div class="context">Pankhurst otwarcie broni autokratycznego modelu zarządzania WSPU.</div>
+        <div class="chapter-ref">Księga I, Rozdział IV</div>
+        <blockquote>
+            Autokratyczna? Owszem. Ale, moglibyście zarzucić, organizacja sufrażystek powinna być demokratyczna. Cóż, członkinie W.S.P.U. nie zgadzają się z wami. Nie wierzymy w skuteczność zwykłej organizacji sufrażystek. W.S.P.U. nie jest skrępowana złożonością regulaminów. Nie mamy konstytucji ani statutu; nie ma nic do poprawiania, majstrowania czy kłócenia się na dorocznym zebraniu. W istocie nie mamy dorocznego zebrania, nie mamy posiedzeń roboczych, nie mamy wyborów. W.S.P.U. jest po prostu armią sufrażystek w polu. Jest to armia czysto ochotnicza i nikt nie jest zmuszony w niej pozostawać.
+        </blockquote>
+    </div>
+
+    <!-- Fragment 4 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">4</div>
+            <h2>Odwaga i konfrontacja</h2>
+        </div>
+        <div class="context">Pankhurst publicznie stawia czoła politykom, żądając konkretnych zobowiązań.</div>
+        <div class="chapter-ref">Księga I, Rozdział III</div>
+        <blockquote>
+            „Sir Charles M'Laren" — zaczęłam bez ogródek — „powiedział nam, że wielu jego kolegów pragnie sukcesu sprawy kobiecego prawa wyborczego. Tymczasem każda z nas wie, że w tym właśnie momencie posłowie Izby Gmin losują o miejsce w debatach. Czy Sir Charles M'Laren powie nam, czy któryś z posłów przygotowuje się do wniesienia projektu ustawy o prawach wyborczych kobiet? Czy powie nam, do czego on i inni posłowie zobowiążą się na rzecz reformy, którą tak gorąco popierają?"
+        </blockquote>
+        <blockquote>
+            Oczywiście zmieszany Sir Charles nie był przygotowany, by nam cokolwiek takiego powiedzieć, i delegacja odeszła w zamieszaniu i gniewie. Powiedziano mi, że byłam intruzem, bezczelną natrętką.
+        </blockquote>
+    </div>
+
+    <!-- Fragment 5 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">5</div>
+            <h2>Narodziny dziecka w celi</h2>
+        </div>
+        <div class="context">Pankhurst opisuje warunki w więzieniu Holloway i traumatyczne doświadczenie.</div>
+        <div class="chapter-ref">Księga II, Rozdział II</div>
+        <blockquote>
+            Umilkła na kilka minut, a potem znów zaczęła jęczeć, okropnie. Prawda uderzyła mnie jak grom, zbierało mi się na mdłości, gdy uświadomiłam sobie, że życie przychodzi na świat — tam, w tym straszliwym więzieniu. Kobieta, uwięziona przez prawa ustanowione przez mężczyzn, wydawała na świat dziecko. Dziecko urodzone w celi! Nigdy nie zapomnę tej nocy, ani tego, co wycierpiałam z tą kobietą w jej bólach porodowych — kobietą, która, jak się później dowiedziałam, po prostu czekała na rozprawę pod zarzutem, który okazał się bezpodstawny.
+        </blockquote>
+    </div>
+
+    <!-- Fragment 6 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">6</div>
+            <h2>Rozłam z Lawrencami</h2>
+        </div>
+        <div class="context">Pankhurst podejmuje bolesną decyzję o usunięciu bliskich współpracowników.</div>
+        <div class="chapter-ref">Księga III, Rozdział III</div>
+        <blockquote>
+            „Lepiej" — powiedziałam — „by ci, którzy nie potrafią się zgodzić, którzy nie widzą polityki tak samo, uwolnili się, rozstali i kontynuowali swoją politykę tak, jak ją widzą, na swój własny sposób, nieskrępowani przez tych, z którymi nie mogą się już zgadzać."
+        </blockquote>
+        <blockquote>
+            „Nikomu nie ustępuję w uznaniu i wdzięczności dla państwa Pethick Lawrence za nieocenione usługi, jakie oddali walczącemu ruchowi na rzecz praw wyborczych kobiet, i głęboko wierzę, że ruch kobiecy zyska na tym, iż będą wolni pracować na rzecz praw wyborczych kobiet w przyszłości tak, jak uznają za najlepsze, podczas gdy my z Społeczno-Politycznej Unii Kobiet będziemy kontynuować walczącą agitację na rzecz praw wyborczych kobiet, zapoczątkowaną przez moją córkę i mnie, i garść kobiet ponad sześć lat temu."
+        </blockquote>
+    </div>
+
+    <!-- Fragment 7 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">7</div>
+            <h2>Eskalacja — uzasadnienie militarnych metod</h2>
+        </div>
+        <div class="context">Pankhurst ogłasza przejście do destrukcji własności jako narzędzia politycznego.</div>
+        <div class="chapter-ref">Księga III, Rozdział III</div>
+        <blockquote>
+            „Jest coś, na czym rządom zależy o wiele bardziej niż na ludzkim życiu, a jest to bezpieczeństwo własności, i to właśnie poprzez własność uderzymy w wroga. Odtąd kobiety, które się ze mną zgadzają, powiedzą: «Lekceważymy wasze prawa, panowie, stawiamy wolność, godność i dobro kobiet ponad wszystkie takie względy, i będziemy kontynuować tę wojnę, jak czyniliśmy to w przeszłości; a wszelkie straty w mieniu lub szkody w mieniu nie będą naszą winą. Będą winą tego Rządu, który przyznaje sprawiedliwość naszych żądań, lecz odmawia ich spełnienia.»"
+        </blockquote>
+    </div>
+
+    <!-- Fragment 8 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">8</div>
+            <h2>Karmienie siłą</h2>
+        </div>
+        <div class="context">Opis pierwszego karmienia siłą (force-feeding) więźniarki Mrs. Leigh.</div>
+        <div class="chapter-ref">Księga II, Rozdział V</div>
+        <blockquote>
+            Na środku pokoju stało solidne krzesło na bawełnianym prześcieradle. Pod ścianą, jakby gotowe do akcji, stały cztery strażniczki. (...) Zaczął wpychać rurkę w jej nozdrze. Ból był tak straszny, że krzyczała raz za razem. Trzy strażniczki wybuchnęły płaczem, a młodszy lekarz błagał drugiego, by przestał. Mając rozkazy od Rządu, lekarz kontynuował i rurka została wepchnięta do żołądka. (...) „Bębenki w moich uszach" — powiedziała później — „wydawały się pękać. Czułam ból aż po koniec mostka. Gdy wreszcie rurka została wyciągnięta, czuło się, jakby tył nosa i gardła był wyrywany razem z nią."
+        </blockquote>
+    </div>
+
+    <!-- Fragment 9 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">9</div>
+            <h2>„Będę walczyć" — mowa obronna</h2>
+        </div>
+        <div class="context">Proces w Old Bailey, kwiecień 1913. Pankhurst sama się broni.</div>
+        <div class="chapter-ref">Księga III, Rozdział V</div>
+        <blockquote>
+            „W chwili, gdy opuszczę tę salę sądową, jeśli zostanę skazana na więzienie, czy to ciężkie, czy w lżejszej formie (...) od tej chwili całkiem świadomie odmówię przyjmowania pokarmu — dołączę do kobiet, które już w Holloway prowadzą strajk głodowy. Wyjdę z więzienia, żywa lub martwa, w najwcześniejszym możliwym momencie; a gdy znów będę na wolności, jak tylko będę fizycznie zdolna, ponownie włączę się do tej walki. Życie jest bardzo drogie każdemu z nas. Nie szukam ani męczeństwa, ani samobójstwa, lecz postawię to przed każdym Rządem w Anglii (...) Nie mam poczucia winy. Czuję, że spełniłam swój obowiązek. Uważam się za jeńca wojennego. (...) Będę walczyć, będę walczyć, będę walczyć — od chwili, gdy wejdę do więzienia."
+        </blockquote>
+    </div>
+
+    <!-- Fragment 10 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">10</div>
+            <h2>Czarny piątek</h2>
+        </div>
+        <div class="context">18 listopada 1910 — policja dostała rozkaz brutalnego traktowania sufrażystek.</div>
+        <div class="chapter-ref">Księga II, Rozdział VII</div>
+        <blockquote>
+            Rozkazy najwyraźniej zostały wydane, by policja była obecna na ulicach i by kobiety były przerzucane od jednego umundurowanego lub nieumundurowanego policjanta do drugiego, by traktowano je tak brutalnie, że sam strach zmusi je do odwrotu. Twierdzę, że rozkazy zostały wydane, i jako jeden z dowodów mogę najpierw wskazać, że przy wszystkich poprzednich okazjach policja najpierw próbowała zawrócić delegacje, a gdy kobiety upierały się, by iść dalej — aresztowała je. Pojedynczy policjanci czasem zachowywali się wobec nas z okrucieństwem i złośliwością, ale nigdy nic podobnego do tej jednomyślnej i masowej brutalności, jaką okazano w Czarny Piątek.
+        </blockquote>
+    </div>
+
+    <!-- Fragment 11 -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">11</div>
+            <h2>Sens walki — mowa końcowa na procesie</h2>
+        </div>
+        <div class="context">Pankhurst tłumaczy ławie przysięgłych, dlaczego kobiety zdecydowały się na łamanie prawa.</div>
+        <div class="chapter-ref">Księga III, Rozdział II</div>
+        <blockquote>
+            „Ponad tysiąc kobiet trafiło do więzienia w toku tej agitacji, odcierpiało swe wyroki, wyszło z więzienia ze zdrowiem naruszonym, osłabionych na ciele, lecz nie na duchu. (...) Nie napadłyśmy na nikogo; nie wyrządziłyśmy nikomu krzywdy. (...) Nie jesteśmy ludźmi, którzy lubią się chwalić; nie jesteśmy ludźmi, którzy postawiliby się w takiej sytuacji, gdyby nie byli przekonani, że to jedyna droga. Próbowałam — przez całe życie pracowałam dla tej sprawy — próbowałam argumentów, próbowałam perswazji. (...) Jestem przekonana, że opinia publiczna jest z nami — że została stłumiona — celowo stłumiona — tak że w publicznej sali sądowej jest się wdzięcznym za to, że pozwolono mówić w tej kwestii."
+        </blockquote>
+    </div>
+
+
+</div>
+
+<div class="footer">
+    Psychologia Przywództwa · Moduł 1 · Uniwersytet SWPS · Prowadzący: Adam Sienkiewicz<br>
+    Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (domena publiczna)
+</div>
+
+</body>
+</html>

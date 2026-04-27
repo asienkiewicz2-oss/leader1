@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ernest Shackleton — Fragmenty z „South"</title>
+    <style>
+        :root {
+            --navy: #1B2A4A;
+            --dark-navy: #0F172A;
+            --teal: #0D7377;
+            --gold: #C5922E;
+            --coral: #E17055;
+            --light-gray: #F0F0F0;
+            --med-gray: #999999;
+            --dark-text: #2D3436;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+            background: var(--dark-navy);
+            color: #E8E8E8;
+            line-height: 1.7;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--dark-navy) 100%);
+            padding: 60px 20px 40px;
+            text-align: center;
+            border-bottom: 4px solid var(--gold);
+        }
+
+        .hero img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid var(--gold);
+            margin-bottom: 24px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+        }
+
+        .hero h1 {
+            font-size: 2.2em;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.1em;
+            color: var(--gold);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .hero .source {
+            font-size: 0.85em;
+            color: var(--med-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+        }
+
+        .intro {
+            background: rgba(13, 115, 119, 0.15);
+            border-left: 4px solid var(--teal);
+            padding: 20px 24px;
+            margin-bottom: 40px;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.95em;
+            color: #ccc;
+        }
+
+        .fragment {
+            margin-bottom: 48px;
+        }
+
+        .fragment-header {
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .fragment-number {
+            background: var(--teal);
+            color: #fff;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9em;
+            flex-shrink: 0;
+        }
+
+        .fragment h2 {
+            font-size: 1.3em;
+            color: var(--gold);
+        }
+
+        .fragment .chapter-ref {
+            font-size: 0.8em;
+            color: var(--med-gray);
+            margin-bottom: 12px;
+        }
+
+        blockquote {
+            background: rgba(255,255,255,0.04);
+            border-left: 3px solid var(--gold);
+            padding: 16px 20px;
+            margin: 12px 0;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+            color: #ddd;
+        }
+
+        blockquote + blockquote {
+            margin-top: 8px;
+        }
+
+        .omission {
+            text-align: center;
+            color: var(--med-gray);
+            font-size: 0.85em;
+            margin: 8px 0;
+        }
+
+
+        .footer {
+            text-align: center;
+            padding: 32px 20px;
+            color: var(--med-gray);
+            font-size: 0.8em;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer a {
+            color: var(--teal);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.6em; }
+            .hero img { width: 150px; height: 150px; }
+            blockquote { padding: 12px 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Ernest_Shackleton_before_1909.jpg/500px-Ernest_Shackleton_before_1909.jpg"
+         alt="Sir Ernest Shackleton, ok. 1904">
+    <h1>Sir Ernest Shackleton</h1>
+    <div class="subtitle">South: The Story of Shackleton's Last Expedition, 1914–1917</div>
+    <div class="source">Shackleton, E. H. (1919). London: William Heinemann.<br>
+    Tekst na podstawie Project Gutenberg (eBook #5199). Tłumaczenie na język polski.</div>
+</div>
+
+<div class="container">
+
+    <div class="intro">
+        Poniżej zamieszczono wybrane fragmenty autobiografii Shackletona w tłumaczeniu na język polski —
+        materiał do analizy stylów przywódczych na zajęciach <strong>Psychologia Przywództwa</strong>
+        (Uniwersytet SWPS). Pominięcia oznaczono symbolem [...].
+    </div>
+
+    <!-- Fragment I -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">I</div>
+            <h2>Porzucenie statku</h2>
+        </div>
+        <div class="chapter-ref">Rozdział IV — Utrata <em>Endurance</em></div>
+        <blockquote>
+            „Po długich miesiącach nieustannego niepokoju i napięcia, po chwilach, gdy nadzieja biła wysoko, i chwilach, gdy perspektywy były czarne jak noc, nadszedł koniec <em>Endurance</em>. Lecz choć zmuszeni byliśmy porzucić statek, zmiażdżony ponad wszelką nadzieję na postawienie go w pionie, jesteśmy żywi i zdrowi, i mamy zapasy oraz wyposażenie na zadanie, które przed nami stoi. Tym zadaniem jest dotrzeć na ląd ze wszystkimi członkami Wyprawy. Trudno opisać, co czuję. Dla żeglarza jego statek jest czymś więcej niż pływającym domem, a w <em>Endurance</em> skupiłem ambicje, nadzieje i pragnienia. Teraz, trzeszcząc i jęcząc, z pękającymi belkami i rozchylającymi się ranami, powoli oddaje swe czujące życie u samego progu swej drogi."
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            „[Ludzie] kontynuowali pracę z najwyższym zaangażowaniem i ufali mi, że w końcu wszyscy dotrzemy do bezpiecznego miejsca. Potem zjedliśmy kolację, którą kucharz przygotował na wielkim palniku na tłuszczu wielorybim, a po wyznaczeniu warty wszyscy oprócz wartownika udali się na spoczynek." Ja sam nie mogłem zasnąć. Zniszczenie i porzucenie statku nie było nagłym wstrząsem. Katastrofa zagrażała nam od wielu miesięcy i rozważałem swoje plany na wszelkie ewentualności setki razy. Ale myśli, które przychodziły mi do głowy, gdy chodziłem tam i z powrotem w ciemności, nie były szczególnie pogodne. Zadaniem było teraz zapewnić bezpieczeństwo całej grupie i na to musiałem skierować swoje siły i zdolności umysłowe, wykorzystując każdą odrobinę wiedzy, jaką dało mi doświadczenie z Antarktyki.
+        </blockquote>
+    </div>
+
+    <!-- Fragment II -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">II</div>
+            <h2>Herbata na lodzie</h2>
+        </div>
+        <div class="chapter-ref">Rozdział IV — Utrata <em>Endurance</em></div>
+        <blockquote>
+            Kucharz rozpalił palnik na tłuszczu wielorybim, a chwilę później, gdy siedziałem za rogiem pieca, usłyszałem, jak jeden z ludzi mówi: „Kucharzu, lubię mocną herbatę." Drugi dorzucił: „Kucharzu, ja lubię słabą." Miło było wiedzieć, że ich umysły są spokojne, ale uznałem, że to odpowiedni moment, by wspomnieć, że herbata będzie taka sama dla wszystkich i że będziemy mieli szczęście, jeśli za dwa miesiące w ogóle będziemy mieli herbatę. Przyszło mi wówczas do głowy, że ten incydent miał pewne znaczenie psychologiczne. Oto ludzie, których dom został zmiażdżony, obóz rozbity na niestabilnych krach lodowych, a ich szanse na dotarcie do bezpiecznego miejsca wydawały się odległe — spokojnie zajmowali się szczegółami codziennej egzystencji i poświęcali myśli tak błahym sprawom jak moc herbaty.
+        </blockquote>
+    </div>
+
+    <!-- Fragment III -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">III</div>
+            <h2>Zatonięcie <em>Endurance</em></h2>
+        </div>
+        <div class="chapter-ref">Rozdział V — Obóz oceaniczny</div>
+        <blockquote>
+            „21 listopada 1915. — Tego wieczoru, gdy leżeliśmy w namiotach, usłyszeliśmy, jak Boss woła: «Tonie, chłopcy!» W sekundę byliśmy na nogach, na punkcie obserwacyjnym i innych miejscach z dobrym widokiem, i rzeczywiście — tam był nasz biedny statek, milę i pół dalej, walczący w agonii śmierci. Zatonął dziobem, z rufą wzniesioną w powietrze. Potem wykonał jedno szybkie zanurzenie i lód zamknął się nad nim na wieki. Dawało to mdlące uczucie, bo choć pozbawiony masztów i bezużyteczny, wydawał się być łącznikiem z zewnętrznym światem. Bez niego nasza nędza wydaje się bardziej podkreślona, nasza samotność bardziej całkowita. [...] Wątpię, czy wśród nas był choćby jeden, kto nie odczuł osobistego wzruszenia, gdy Sir Ernest, stojąc na szczycie punktu obserwacyjnego, powiedział z pewnym smutkiem i cicho: «Odeszła, chłopcy.»"
+        </blockquote>
+    </div>
+
+    <!-- Fragment IV -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">IV</div>
+            <h2>Ciężar przywództwa</h2>
+        </div>
+        <div class="chapter-ref">Rozdział VIII — Ucieczka z lodu</div>
+        <blockquote>
+            Nie sądzę, bym kiedykolwiek wcześniej tak mocno odczuwał niepokój, który wiąże się z przywództwem. Gdy spoglądałem w dół na obóz, by dać odpocząć oczom od wysiłku obserwowania rozległej białej przestrzeni przerwanej tą jedną czarną wstążką otwartej wody, widziałem, że moi towarzysze czekali z większym niż zwykle zainteresowaniem, by dowiedzieć się, co o tym wszystkim myślę.
+        </blockquote>
+    </div>
+
+    <!-- Fragment V -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">V</div>
+            <h2>Decyzja o rejsie do Georgii Południowej</h2>
+        </div>
+        <div class="chapter-ref">Rozdział IX — Podróż łodzią</div>
+        <blockquote>
+            Podróż łodzią w poszukiwaniu pomocy była konieczna i nie mogła być odkładana. Taki wniosek narzucił mi się siłą rzeczy. Najbliższym portem, w którym z pewnością można było uzyskać pomoc, było Port Stanley na Wyspach Falklandzkich, 540 mil dalej, ale nie mogliśmy liczyć na żeglugę pod wiatr z dominującego kierunku północno-zachodniego w kruchej i osłabionej łodzi z małą powierzchnią żagli. Georgia Południowa leżała ponad 800 mil dalej, ale w strefie wiatrów zachodnich, i mogłem liczyć na spotkanie wielorybników w którejkolwiek ze stacji wielorybniczych na wschodnim wybrzeżu.
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            Sprawa wymagała szczegółowego rozważenia, ponieważ wszyscy wiedzieli, że niebezpieczeństwa proponowanej podróży były skrajne. Ryzyko było uzasadnione jedynie naszą pilną potrzebą pomocy. Ocean na południe od Przylądka Horn w połowie maja znany jest jako najbardziej burzliwy, miotany sztormami akwen na świecie. Pogoda wówczas jest niestabilna, niebo ponure i zachmurzone, a wichury niemal nieustanne. Musieliśmy stawić czoła tym warunkom w małej i potłuczonej przez żywioły łodzi, już nadwyrężonej pracą minionych miesięcy.
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            Podjąwszy decyzję, przeszedłem z Worsleyem i Wildem przez zamieć, by obejrzeć <em>James Caird</em>. Sześciometrowa łódź nigdy nie wyglądała na dużą; wydawała się tajemniczo skurczyć, gdy patrzyłem na nią w świetle naszego nowego przedsięwzięcia.
+        </blockquote>
+    </div>
+
+    <!-- Fragment VI -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">VI</div>
+            <h2>Pożegnanie na Wyspie Słonia</h2>
+        </div>
+        <div class="chapter-ref">Rozdział IX — Podróż łodzią</div>
+        <blockquote>
+            Udałem się na brzeg łodzią <em>Stancomb Wills</em> i odbyłem ostatnią rozmowę z Wildem, który pozostawał z pełnym dowództwem, z instrukcjami co do toku postępowania w przypadku naszego niepowodzenia w sprowadzeniu pomocy, lecz praktycznie pozostawiłem całą sytuację i zakres działania oraz decyzje jego własnemu osądowi, pewien, że będzie postępował mądrze. Powiedziałem mu, że powierzam mu całą grupę, i pożegnałem się z ludźmi. [...] Ludzie pozostający na miejscu tworzyli żałosną małą grupkę na plaży, z ponurymi szczytami wyspy za plecami i morzem szumiącym u ich stóp, ale machali do nas i wydali trzy serdeczne okrzyki. W ich sercach była nadzieja i ufali, że sprowadzamy pomoc, której potrzebowali.
+        </blockquote>
+    </div>
+
+    <!-- Fragment VII -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">VII</div>
+            <h2>Szesnaście dni na oceanie</h2>
+        </div>
+        <div class="chapter-ref">Rozdział IX — Podróż łodzią</div>
+        <blockquote>
+            Opowieść o następnych szesnastu dniach jest historią najwyższego zmagania pośród kołyszących się wód. Subantarktyczny Ocean sprostał swej złowrogiej zimowej reputacji. [...] Stłoczeni w naszych ciasnych kwaterach i nieprzerwanie mokrzy od rozbryzgów, cierpieliśmy dotkliwie z powodu zimna przez całą podróż. Walczyliśmy z morzem i wiatrem, a jednocześnie codziennie toczyliśmy bój o przetrwanie.
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            Pragnienie nas opanowało. Nie ośmieliłem się zwiększyć przydziału wody, ponieważ niesprzyjający wiatr mógł odgonić nas od wyspy i wydłużyć naszą podróż o wiele dni. [...] Musiałem być bardzo stanowczy, odmawiając komukolwiek antycypowania jutrzejszej porcji, o co czasem mnie błagano.
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            O 12.30 przez rozdarcie w chmurach McCarthy dostrzegł czarne klify Georgii Południowej, dokładnie czternaście dni po opuszczeniu Wyspy Słonia. To była chwila radości. Dręczeni pragnieniem, przemarznięci i osłabieni, promieniowaliśmy szczęściem. Robota była niemal skończona.
+        </blockquote>
+    </div>
+
+    <!-- Fragment VIII -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">VIII</div>
+            <h2>Stromness</h2>
+        </div>
+        <div class="chapter-ref">Rozdział X — Przez Georgię Południową</div>
+        <blockquote>
+            „Cierpieliśmy, głodowaliśmy i triumfowaliśmy, czołgaliśmy się w dół, lecz chwytaliśmy chwałę, rośliśmy pośród wielkości całości." Widzieliśmy Boga w Jego wspaniałości, słyszeliśmy tekst, który wygłasza Natura. Dotarliśmy do nagiej duszy człowieka.
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            „Nie poznaje mnie pan?" — zapytałem.<br><br>
+            „Znam pański głos" — odpowiedział z wahaniem. „Jest pan pierwszym oficerem <em>Daisy</em>."<br><br>
+            „Nazywam się Shackleton" — powiedziałem.<br><br>
+            Natychmiast wyciągnął rękę i powiedział: „Proszę wejść. Proszę wejść."<br><br>
+            „Proszę mi powiedzieć, kiedy skończyła się wojna?" — zapytałem.
+        </blockquote>
+    </div>
+
+    <!-- Fragment IX -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">IX</div>
+            <h2>Wyspa Słonia — oczekiwanie</h2>
+        </div>
+        <div class="chapter-ref">Rozdział XII — Wyspa Słonia</div>
+        <blockquote>
+            Od dwóch tygodni po moim odejściu Wild każdego dnia zwijał swój śpiwór z uwagą: „Szykujcie się, chłopcy, Boss może dziś przypłynąć." I rzeczywiście, pewnego dnia mgła się rozstąpiła i ukazała statek, na który czekali, za którym tęsknili i o którym marzyli od ponad czterech miesięcy.
+        </blockquote>
+    </div>
+
+    <!-- Fragment X -->
+    <div class="fragment">
+        <div class="fragment-header">
+            <div class="fragment-number">X</div>
+            <h2>Ratunek</h2>
+        </div>
+        <div class="chapter-ref">Rozdział XI — Ratunek</div>
+        <blockquote>
+            Mały parowiec szybko pokonał dystans w stosunkowo dobrej pogodzie i gdy zbliżaliśmy się do Wyspy Słonia, okazało się, że lód jest otwarty. [...] Wszyscy byli na pokładzie <em>Yelcho</em> w ciągu godziny i popłynęliśmy na północ z najwyższą prędkością, na jaką stać było mały parowiec.
+        </blockquote>
+        <p class="omission">[...]</p>
+        <blockquote>
+            Dwudziestu dwóch ludzi na Wyspie Słonia było u kresu swych sił, gdy <em>Yelcho</em> do nich dotarł.
+        </blockquote>
+    </div>
+
+
+</div>
+
+<div class="footer">
+    Psychologia Przywództwa · Moduł 1 · Uniwersytet SWPS · Prowadzący: Adam Sienkiewicz<br>
+    Zdjęcie: <a href="https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (domena publiczna)
+</div>
+
+</body>
+</html>
